@@ -29,3 +29,10 @@ Roll number:2601730371
 Course: BTech CSE AI & ML
 Section: G
 University: K.R. Mangalam University
+## Future Improvements
+- Student Login System
+- Online Course Enrollment
+- User Dashboard
+- Online Payment Integration
+- Course Progress Tracking
+
