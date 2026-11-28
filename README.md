@@ -1,0 +1,30 @@
+# Learnify – Online Learning Platform
+
+## About Project
+Learnify is an online learning platform
+designed to help students learn new skills
+and explore online courses.
+
+## Features
+- Home Page
+- Course Categories
+- Online Courses
+- Pricing Plans
+- About Section
+- Contact Form
+- Student Testimonials
+
+## Technologies Used
+- HTML5
+- CSS3
+
+## How to Run
+1. Download the project.
+2. Open the project folder in VS Code.
+3. Open index.html using Live Server.
+
+## Developed By
+Name: Mohd Kaif
+Course: BTech CSE AI & ML
+Section: G
+University: K.R. Mangalam University
